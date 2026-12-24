@@ -5,6 +5,8 @@
 [![Zero Proxy](https://img.shields.io/badge/Architecture-Zero--Proxy%20Fast%20JSON-brightgreen)](#included-mcp-actors)
 [![Pricing](https://img.shields.io/badge/Pricing-Pay%20Per%20Event%20(%240%20Start)-orange)](#pricing)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-theodore3333-apify-mcp-intelligence-suite-459a9851/badge.svg)](https://www.tensorblock.co/mcp/servers/github-theodore3333-apify-mcp-intelligence-suite-459a9851)
+
 Production-ready **Model Context Protocol (MCP)** data tools hosted on **Apify**, engineered specifically for **Claude Desktop, Cursor, Windsurf, VS Code, LangGraph, Clay, and n8n**.
 
 Every tool in this suite is designed around **AI-agent ergonomics**:
